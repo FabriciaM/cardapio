@@ -1,0 +1,46 @@
+{
+  "entradas": [
+    {
+      "tipo": "Entrada",
+      "nome": "Bruschetta",
+      "descricao": "Pão italiano com tomate, manjericão e azeite.",
+      "preco": "R$12,50",
+      "ingredientes": ["Ingredientes: pão italiano", "tomate", "manjericão", "azeite"],
+      "acompanhamentos": ["Acompanhamento: Sem acompanhamento"],
+      "img": "imagens/brusqueta.png"
+    }
+  ],
+  "pratos_principais": [
+    {
+      "tipo": "Prato Principal",
+      "nome": "Filé ao molho madeira",
+      "descricao": "Filé mignon com molho madeira e arroz à grega.",
+      "preco": "R$39,90",
+      "ingredientes": ["Ingredientes: filé mignon", "molho madeira", "arroz", "passas", "cenoura", "ervilha"],
+      "acompanhamentos": [" Acompanhamentos: batata frita", "salada verde"],
+      "img": "imagens/bife.png"
+    }
+  ],
+  "sobremesas": [
+    {
+      "tipo": "Sobremesa",
+      "nome": "Petit Gâteau",
+      "descricao": "Bolo quente de chocolate com sorvete de baunilha.",
+      "preco": "R$18,00",
+      "ingredientes": ["Ingredientes: chocolate", "farinha", "açúcar", "ovos", "sorvete de baunilha"],
+      "acompanhamentos": ["Acompanhamento: Sem acompanhamento"],
+      "img": "imagens/petit.jpeg"
+    }
+  ],
+  "bebidas": [
+    {
+      "tipo": "Bebida",
+      "nome": "Suco de Laranja",
+      "descricao": "Suco natural de laranja espremida na hora.",
+      "preco": "R$15,00",
+      "ingredientes": ["Ingredientes: laranja", "açúcar", "gelo", "água"],
+      "acompanhamentos": ["Acompanhamento: Sem acompanhamento"],
+      "img": "imagens/suco.jpg"
+    }
+  ]
+}

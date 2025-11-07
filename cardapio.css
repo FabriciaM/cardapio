@@ -1,0 +1,64 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* define a cor/gradiente do fundo para toda a página */
+body {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items:baseline;     /* centraliza verticalmente */
+    padding: 24px;
+    background-color: #ecd7b8;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.container{
+    width: 100vw;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: stretch;
+    text-align: center;
+    box-sizing: border-box;
+    padding: 10px;
+    justify-content: center;
+    
+}
+
+.entrada, .principal, .sobremesa, .bebida{
+    background: radial-gradient(circle, rgb(248, 236, 219), rgb(231, 189, 120));
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+
+    /* alterações para deixar as duas com o mesmo comprimento */
+    flex: 0 1 350px;   /* mesmas regras de flex (largura base igual) */
+    min-height: 200px; /* altura mínima igual — ajuste conforme precisar */
+    box-sizing: border-box;
+    align-items: center; /* mantém o conteúdo centralizado horizontalmente */
+    justify-content: flex-start;
+    
+}
+.nome{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+img{
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.descricao, .preco, .ingredientes{
+    margin-bottom: 5px;
+    font-size: 15px;
+    
+}
+
